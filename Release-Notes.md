@@ -11,7 +11,7 @@ This page highlights key updates, improvements, and fixes included in each relea
 - Add details here about newly introduced features.
 
 ### 🛠 Fixes & Improvements
-- 
+- [PR #2107](https://github.com/flutter/flutter/pull/2107)
 
 - Other bug fixes and minor improvements.
 
